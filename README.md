@@ -1,4 +1,4 @@
-# 👋 Hello World!
+# ⚙️ Infrastructure Engineer | Linux | Virtualization | Networking
 
 🌎 From Rio de Janeiro to the world — I'm an Infrastructure Engineer focused on Linux systems, virtualization and distributed environments.
 
@@ -13,6 +13,7 @@ I work at the intersection of **technology, education and real-world impact**, b
 - 📦 Containers and services (Docker)
 - 🌐 Networking, VPN and infrastructure troubleshooting
 - 🧩 Integration of systems in educational and small business environments
+- 🏢 Samba4 Active Directory Domain Services (AD DS) implementation and management
 
 ---
 
@@ -23,7 +24,7 @@ I work at the intersection of **technology, education and real-world impact**, b
 - Proxmox virtualization environment  
 - Samba4 (Active Directory / File Server)  
 - VPN services for remote access  
-- ERP migration to Linux-based environments  
+- ERP migration to Linux-based environments
 
 Always aiming for:
 
