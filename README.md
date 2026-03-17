@@ -1,12 +1,58 @@
-## нєℓℓσ 𝘄𝗼𝗿𝗹𝗱!
+# 👋 Hello World!
 
-📍 Do Rio de Janeiro para o mundo, sou educador e desenvolvedor. Trabalho com projetos que unem **tecnologia e transformação social**, levando conhecimento técnico onde ele realmente importa: para as pessoas. Também forneço suporte e consultoria para empresas.
+🌎 From Rio de Janeiro to the world — I'm an Infrastructure Engineer focused on Linux systems, virtualization and distributed environments.
 
-🛠️ Sou fascinado por sistemas livres, automações com Arduino, redes complexas e tudo que envolva administração de sistemas e infraestrutura. Gosto de misturar eletrônica, filosofia e estética cyberpunk com um pé no terminal e outro na sala de aula.
-
-💻 No momento estou construindo e administrando uma estrutura educacional baseada em servidores **Proxmox** fornecendo serviços como **Samba4-FS** e **Active Directory**, **VPN**, Migrando o **ERP** para rodar em ambiente linux, além de planejar e fornecer outros serviços sob demanda.  
-Estou sempre buscando soluções descentralizadas, livres e leves. Com isso ajudo empresas e pessoas a se livrarem das amarras do ambiente proprietário para asumir o controle da sua própria infraestrutura computacional com segurança e performace.
-
-> ✊ *Tecnologia se compartilha. Código se escreve junto.*
+I work at the intersection of **technology, education and real-world impact**, building and maintaining systems that are reliable, efficient and accessible.
 
 ---
+
+## 🧠 What I Do
+
+- 🐧 Linux systems administration (Arch, Debian-based)
+- 🖥️ Virtualization (Proxmox, KVM)
+- 📦 Containers and services (Docker)
+- 🌐 Networking, VPN and infrastructure troubleshooting
+- 🧩 Integration of systems in educational and small business environments
+
+---
+
+## ⚙️ Current Work
+
+💻 Designing and maintaining an educational infrastructure powered by:
+
+- Proxmox virtualization environment  
+- Samba4 (Active Directory / File Server)  
+- VPN services for remote access  
+- ERP migration to Linux-based environments  
+
+Always aiming for:
+
+- ⚡ Performance  
+- 🔐 Security  
+- 🧱 Stability  
+- 🕊️ Technological independence  
+
+---
+
+## 🧪 Interests
+
+- Infrastructure automation  
+- Homelab experiments  
+- Free and open-source systems  
+- Robotics (ROS, Arduino)  
+- Decentralized technologies  
+
+---
+
+## ⚡ Philosophy
+
+> ✊ Technology should empower people — not lock them in.
+
+I believe in building systems that give users **control, knowledge and autonomy** over their own infrastructure.
+
+---
+
+## 🚀 Projects
+
+- 🧪 Linux Homelab (in progress)
+- 🔄 Hyper-V → Proxmox migration (documentation coming soon)
