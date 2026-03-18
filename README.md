@@ -1,59 +1,57 @@
-# ⚙️ Infrastructure Engineer | Linux | Virtualization | Networking
+⚙️ Infrastructure Engineer | Linux | Virtualization | Networking
 
-🌎 From Rio de Janeiro to the world — I'm an Infrastructure Engineer focused on Linux systems, virtualization and distributed environments.
+I build and maintain systems with focus on reliability, simplicity and long-term stability.
 
-I work at the intersection of **technology, education and real-world impact**, building and maintaining systems that are reliable, efficient and accessible.
-
----
-
-## 🧠 What I Do
-
-- 🐧 Linux systems administration (Arch, Debian-based)
-- 🖥️ Virtualization (Proxmox, KVM)
-- 📦 Containers and services (Docker)
-- 🌐 Networking, VPN and infrastructure troubleshooting
-- 🧩 Integration of systems in educational and small business environments
-- 🏢 Samba4 Active Directory Domain Services (AD DS) implementation and management
+Most of my work is around Linux environments, virtualization and network services — with attention to how systems behave in production and under real usage.
 
 ---
 
-## ⚙️ Current Work
+## What I work with
 
-💻 Designing and maintaining an educational infrastructure powered by:
-
-- Proxmox virtualization environment  
-- Samba4 (Active Directory / File Server)  
-- VPN services for remote access  
-- ERP migration to Linux-based environments
-
-Always aiming for:
-
-- ⚡ Performance  
-- 🔐 Security  
-- 🧱 Stability  
-- 🕊️ Technological independence  
+- Linux system administration (Arch, Debian-based)
+- Virtualization (Proxmox, KVM)
+- Containers and services (Docker)
+- Networking, VPN and infrastructure troubleshooting
+- System integration for educational and small-scale environments
+- Samba4 Active Directory (AD DS)
 
 ---
 
-## 🧪 Interests
+## Current work
 
-- Infrastructure automation  
-- Homelab experiments  
-- Free and open-source systems  
-- Robotics (ROS, Arduino)  
-- Decentralized technologies  
+Designing and maintaining an educational infrastructure based on:
+
+- Proxmox virtualization
+- Samba4 (Active Directory / file services)
+- VPN for remote access
+- Migration of services to Linux environments
+
+Focus areas:
+
+- Performance
+- Security
+- Stability
+- Operational simplicity
 
 ---
 
-## ⚡ Philosophy
+## Interests
 
-> ✊ Technology should empower people — not lock them in.
-
-I believe in building systems that give users **control, knowledge and autonomy** over their own infrastructure.
+- Infrastructure automation
+- Homelab experiments
+- Free and open-source systems
+- Robotics (ROS, Arduino)
+- Decentralized technologies
 
 ---
 
-## 🚀 Projects
+## Notes
 
-- 🧪 Linux Homelab (in progress)
-- 🔄 Hyper-V → Proxmox migration (documentation coming soon)
+I’m interested in systems that are understandable, maintainable and give users control over their own infrastructure.
+
+---
+
+## Projects
+
+- Linux homelab (in progress)
+- Hyper-V → Proxmox migration (documentation in progress)
