@@ -1,57 +1,52 @@
-⚙️ Infrastructure Engineer | Linux | Virtualization | Networking
+<h1 align="center">Nicholas Affonso</h1>
 
-I build and maintain systems with focus on reliability, simplicity and long-term stability.
+<p align="center">
+  <strong>Linux Infrastructure · Virtualization · Networking · Automation</strong>
+</p>
 
-Most of my work is around Linux environments, virtualization and network services — with attention to how systems behave in production and under real usage.
-
----
-
-## What I work with
-
-- Linux system administration (Arch, Debian-based)
-- Virtualization (Proxmox, KVM)
-- Containers and services (Docker)
-- Networking, VPN and infrastructure troubleshooting
-- System integration for educational and small-scale environments
-- Samba4 Active Directory (AD DS)
+<p align="center">
+  <a href="https://www.linkedin.com/in/nicholasaﬀonsop/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <img src="https://img.shields.io/badge/Location-Rio%20de%20Janeiro%2C%20Brazil-555?style=flat-square" alt="Location">
+</p>
 
 ---
 
-## Current work
+### About
 
-Designing and maintaining an educational infrastructure based on:
+IT professional with experience in **Linux infrastructure, servers, networking, virtualization, technical support, and vocational training**.
 
-- Proxmox virtualization
-- Samba4 (Active Directory / file services)
-- VPN for remote access
-- Migration of services to Linux environments
+My work has included migrating Windows Server workloads to Proxmox, administering Samba AD/DS domains, configuring OpenVPN with dynamic DNS, and troubleshooting servers, networks, and workstations. I also use **Bash** for scripting and automation.
 
-Focus areas:
+Currently studying **Computer Science** at Universidade Cruzeiro do Sul and **Software Development** at Firjan SENAI, where I am learning **Java**.
 
-- Performance
-- Security
-- Stability
-- Operational simplicity
+### Experience & interests
+
+- Linux system administration
+- Proxmox and KVM virtualization
+- Networking and troubleshooting
+- Samba AD/DS
+- OpenVPN and dynamic DNS
+- Bash scripting and automation
+- Technical support and vocational training
+
+### Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,debian,arch,bash,docker,git,github,java,cpp" alt="Linux, Debian, Arch Linux, Bash, Docker, Git, GitHub, Java, and C++">
+</p>
+
+<sub>Java and C++ are currently part of my studies.</sub>
+
+### Currently learning
+
+- Java and software development at Firjan SENAI
+- Computer Science at Universidade Cruzeiro do Sul
+- C and C++
 
 ---
 
-## Interests
-
-- Infrastructure automation
-- Homelab experiments
-- Free and open-source systems
-- Robotics (ROS, Arduino)
-- Decentralized technologies
-
----
-
-## Notes
-
-I’m interested in systems that are understandable, maintainable and give users control over their own infrastructure.
-
----
-
-## Projects
-
-- Linux homelab (in progress)
-- Hyper-V → Proxmox migration (documentation in progress)
+<p align="center">
+  <i>Based in Rio de Janeiro, Brazil</i>
+</p>
