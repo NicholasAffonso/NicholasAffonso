@@ -18,7 +18,7 @@ IT professional with experience in **Linux infrastructure, servers, networking, 
 
 My work has included migrating Windows Server workloads to Proxmox, administering Samba AD/DS domains, configuring OpenVPN with dynamic DNS, and troubleshooting servers, networks, and workstations. I also use **Bash** for scripting and automation.
 
-Currently studying **Computer Science** at Universidade Cruzeiro do Sul and **Software Development** at Firjan SENAI, where I am learning **Java**.
+Currently studying **Computer Science** at Universidade Cruzeiro do Sul and **Software Development** at Firjan SENAI.
 
 ### Experience & interests
 
@@ -42,7 +42,7 @@ Currently studying **Computer Science** at Universidade Cruzeiro do Sul and **So
 
 - Java and software development at Firjan SENAI
 - Computer Science at Universidade Cruzeiro do Sul
-- C and C++
+- C/C++ and Java
 
 ---
 
