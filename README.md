@@ -28,7 +28,8 @@ Currently studying **Computer Science** at Universidade Cruzeiro do Sul and **So
 - Samba AD/DS
 - OpenVPN and dynamic DNS
 - Bash scripting and automation
-- Technical support and vocational training
+- Technical support
+- Vocational training
 
 ### Technologies
 
@@ -36,13 +37,10 @@ Currently studying **Computer Science** at Universidade Cruzeiro do Sul and **So
   <img src="https://skillicons.dev/icons?i=linux,debian,arch,bash,docker,git,github,java,cpp" alt="Linux, Debian, Arch Linux, Bash, Docker, Git, GitHub, Java, and C++">
 </p>
 
-<sub>Java and C++ are currently part of my studies.</sub>
-
 ### Currently learning
 
-- Java and software development at Firjan SENAI
 - Computer Science at Universidade Cruzeiro do Sul
-- C/C++ and Java
+- Software development at Firjan SENAI
 
 ---
 
