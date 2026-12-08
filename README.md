@@ -8,7 +8,7 @@
   <a href="https://www.linkedin.com/in/nicholasaﬀonsop/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <img src="https://img.shields.io/badge/Location-Rio%20de%20Janeiro%2C%20Brazil-555?style=flat-square" alt="Location">
+  <img src="https://img.shields.io/badge/Location-Rio%20de%20Janeiro%2C%20Brazil-555?style=flat-square">
 </p>
 
 ---
