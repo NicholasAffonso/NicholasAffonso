@@ -41,6 +41,7 @@ Currently studying **Computer Science** at Universidade Cruzeiro do Sul and **So
 
 - Computer Science at Universidade Cruzeiro do Sul
 - Software development at Firjan SENAI
+- C/C++ and Java
 
 ---
 
